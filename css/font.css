@@ -1,0 +1,25 @@
+@font-face {
+    font-family: "Cardo_bold";
+    src: url(../fonts/Cardo-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Cardo_regular";
+    src: url(../fonts/Cardo-Regular.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Cardo_italic";
+    src: url(../fonts/Cardo-Italic.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Roboto_bold";
+    src: url(../fonts/Roboto-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Roboto_regular";
+    src: url(../fonts/Roboto-Regular.ttf);
+    font-weight: 400;
+}
